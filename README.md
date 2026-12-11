@@ -1,5 +1,5 @@
 # fontags-msnzy
-美少女之友优化版本fontags，更符合漫画嵌字
+优化版本fontags，更符合漫画嵌字
 
 拷贝“fonTags”文件夹，粘贴到如下目录：
 
