@@ -5,7 +5,7 @@
 
 Win : 
 
-C:\Program Files\Adobe\Adobe Photoshop 2021\Required\CEP\extensions
+C:\Program Files\Adobe\Adobe Photoshop 2021（你的ps安装位置）\Required\CEP\extensions
 或者
 C:\Program Files (x86)\Common Files\Adobe\CEP\extensions
 
